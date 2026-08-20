@@ -1,0 +1,41 @@
+{
+  "name": "mini-regex",
+  "version": "1.0.0",
+  "description": "A tiny, dependency-free regular expression engine (recursive-descent parser + backtracking matcher) with a Vite playground and a CLI. Built to show how regex works under the hood.",
+  "type": "module",
+  "main": "src/engine/index.ts",
+  "types": "src/engine/index.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "cli": "tsx src/cli/cli.ts"
+  },
+  "keywords": [
+    "regex",
+    "regular-expression",
+    "parser",
+    "matcher",
+    "engine",
+    "typescript",
+    "learning",
+    "compiler"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@types/node": "^20.14.0",
+    "eslint": "^9.9.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "typescript-eslint": "^8.0.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}

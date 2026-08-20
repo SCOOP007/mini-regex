@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mini-regex · 正则引擎 Playground</title>
+  </head>
+  <body>
+    <header>
+      <h1>mini-regex <span class="tag">零依赖正则引擎</span></h1>
+      <p>
+        一个用 TypeScript 手写的微型正则引擎：递归下降解析器 + 回溯匹配器。
+        在左侧输入内容，右侧实时高亮匹配、展示捕获组与解析后的 AST。
+      </p>
+    </header>
+    <main>
+      <section class="panel">
+        <h2>输入</h2>
+        <div class="row">
+          <input id="pattern" placeholder="正则表达式，如 (\\w+)@(\\w+)\\.(\\w+)" spellcheck="false" />
+          <input id="flags" placeholder="i" title="flags: i = 忽略大小写" spellcheck="false" />
+        </div>
+        <textarea id="text" spellcheck="false" placeholder="在此粘贴待匹配的文本…"></textarea>
+        <div id="matchInfo" class="info"></div>
+        <pre id="highlight"></pre>
+      </section>
+      <section class="panel">
+        <h2>捕获组（首个匹配）</h2>
+        <div id="groups"></div>
+        <h2 style="margin-top: 18px">解析后的 AST</h2>
+        <pre id="ast"></pre>
+      </section>
+    </main>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
